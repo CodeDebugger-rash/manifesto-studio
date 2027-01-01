@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#10080b" />
+  <meta name="description" content="Create your personal New Year manifesto." />
+  <title>Manifesto Studio</title>
+  <link rel="icon" type="image/png" sizes="1024x1024" href="./assets/favicon.png?v=2">
+  <link rel="apple-touch-icon" href="./assets/favicon.png?v=2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <section class="auth-section" id="authSection">
+    <h2>Welcome to Your Manifesto</h2>
+    <p>Sign in or create an account to save your dreams.</p>
+
+    <form id="authForm">
+        <input
+            type="email"
+            id="authEmail"
+            placeholder="Your email address"
+            required
+        />
+
+        <input
+            type="password"
+            id="authPassword"
+            placeholder="Create a password"
+            minlength="6"
+            required
+        />
+
+        <button type="submit" id="loginBtn">Log In</button>
+        <button type="button" id="signupBtn">Create Account</button>
+    </form>
+
+    <p id="authMessage"></p>
+
+    
+  </section>
+  <button type="button" id="logoutBtn" class="logout-button" hidden>
+    Log Out
+  </button>
+  <canvas id="webgl" aria-hidden="true"></canvas>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#intro" aria-label="The Year Is Mine home">
+      <span class="brand-mark">✳</span><span>A YEAR<br><b>OF BECOMING.</b></span>
+    </a>
+    <span class="header-note">What will you thank yourself for a year from now?</span>
+    <a class="header-link" href="#studio">BEGIN YOUR STORY <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="intro">
+      <div class="hero-glow"></div>
+    
+      <div class="hero-copy">
+        <p class="eyebrow">
+           <span></span> YOUR DREAMS START HERE
+        </p>
+
+        <h1>
+            SEE IT.<br>
+            <em>FEEL IT.</em><br>
+             BECOME IT.
+        </h1>
+
+         <p class="hero-description">
+            Turn your wildest "what ifs" into a board
+            you can see every day.
+         </p>
+
+         <a class="primary-button" href="#studio">
+            ✨ START MY BOARD
+         </a>
+      </div>
+
+      <div class="hero-side-note">DREAM<br>INTO<br>BECOMING</div>
+      <div class="hero-bottom">
+        <span></span>
+        <span class="scroll-cue"><i></i> SCROLL TO DEFINE YOUR YEAR</span>
+        <span>MADE OF LIGHT & INTENTION</span>
+      </div>
+    </section>
+    
+    <section class="how-section" id="how">
+       <div class="how-heading">
+        <h2>Three steps.<br><em>One beautiful vision.</em></h2>
+        <p>Turn the things you imagine into things you can work towards.</p>
+       </div>
+
+       <div class="how-cards">
+         <div class="how-card">
+          <span class="how-number">01</span>
+          <div class="how-icon">✧</div>
+          <h3>Dream it.</h3>
+          <p>Pick the goals that make your heart race a little.</p>
+         </div>
+
+         <div class="how-card">
+           <span class="how-number">02</span>
+           <div class="how-icon">♡</div>
+           <h3>Pin it.</h3>
+           <p>Add photos, words and colours that feel like you.</p>
+         </div>
+
+        <div class="how-card">
+           <span class="how-number">03</span>
+           <div class="how-icon">✦</div>
+           <h3>Do it.</h3>
+           <p>Give every dream one small next step.</p>
+        </div>
+      </div>
+    </section>
+     
+    <section class="categories-section" id="categories">
+
+      <div class="categories-heading">
+       <h2>Every dream has<br><em>a place here.</em></h2>
+       <p>Choose the areas of your life you want to grow, explore and celebrate.</p>
+     </div>
+
+     <div class="category-grid">
+
+       <a href="#studio" class="category-card">
+        <span class="category-icon">🎓</span>
+        <h3>Brain Era</h3>
+        <p>Learning things my past self thought were impossible.</p>
+        <span class="category-arrow">↗</span>
+      </a>
+
+      <a href="#studio" class="category-card">
+        <span class="category-icon">💼</span>
+        <h3>Career Glow-Up</h3>
+        <p>The offer letter is loading.</p>
+        <span class="category-arrow">↗</span>
+      </a>
+
+      <a href="#studio" class="category-card">
+        <span class="category-icon">💰</span>
+        <h3>Money Moves</h3>
+        <p>Building freedom, one smart choice at a time.</p>
+        <span class="category-arrow">↗</span>
+      </a>
+
+      <a href="#studio" class="category-card">
+        <span class="category-icon">🌿</span>
+        <h3>Health & Peace</h3>
+        <p>Rest is part of the plan.</p>
+        <span class="category-arrow">↗</span>
+      </a>
+
+      <a href="#studio" class="category-card">
+        <span class="category-icon">✈️</span>
+        <h3>Places to Go</h3>
+        <p>New skies, new stories.</p>
+        <span class="category-arrow">↗</span>
+      </a>
+
+      <a href="#studio" class="category-card">
+        <span class="category-icon">💛</span>
+        <h3>My People</h3>
+        <p>Surrounded by those who clap for me.</p>
+        <span class="category-arrow">↗</span>
+      </a>
+
+     </div>
+    </section>
+
+    <section class="studio-section" id="studio">
+      <div class="section-topline"><span>02 / THE MANIFESTO STUDIO</span><span>DEFINE WHAT COMES NEXT</span></div>
+      <div class="studio-heading">
+        <p class="eyebrow"><span></span> THIS IS YOUR SPACE</p>
+        <h2>Decide who<br>you are <em>becoming.</em></h2>
+        <p class="studio-intro">A clear vision starts with honest intentions. Put yours into words. There is no perfect answer—only the one that means something to you.</p>
+      </div>
+
+      
+     <div class="manifesto-form" id="manifestoForm">
+
+       <div class="form-heading">
+        <span>YOUR DREAM BOARD</span>
+        <span>MAKE IT YOURS ✨</span>
+      </div>
+
+      <div class="form-grid">
+
+       <label class="field field-wide">
+        <span class="field-number">01 — NAME YOUR DREAM</span>
+         <input id="dreamTitle" type="text"
+          placeholder="e.g. Travel the world..." required />
+       </label>
+
+       <label class="field field-wide">
+        <span class="field-number">02 — CHOOSE YOUR CATEGORY</span>
+        <select id="dreamCategory" required>
+          <option value="">Choose a category</option>
+          <option>Brain Era</option>
+          <option>Career Glow-Up</option>
+          <option>Money Moves</option>
+          <option>Health & Peace</option>
+          <option>Places to Go</option>
+          <option>My People</option>
+        </select>
+       </label>
+
+       <label class="field field-wide">
+        <span class="field-number">03 — ADD YOUR INSPIRATION IMAGE</span>
+        <input id="dreamImage" type="file"
+          accept="image/*" required />
+        <span class="field-hint">Pin a piece of your future.</span>
+       </label>
+
+       <label class="field field-wide">
+        <span class="field-number">04 — YOUR NEXT STEP</span>
+        <textarea id="dreamNextStep" rows="3"
+          placeholder="What's one small thing you can do to move towards this dream?"
+          required></textarea>
+       </label>
+
+      </div>
+
+      <button class="primary-button submit-button"
+        type="button" id="addDream">
+        PIN TO MY BOARD ✨
+      </button>
+
+     <p class="form-feedback" id="boardFeedback"></p>
+
+    </div>
+
+   <div class="vision-board-area">
+     <div class="board-title">
+       <p class="eyebrow">✧ YOUR FUTURE, VISUALISED</p>
+       <h2>My Vision <em>Board.</em></h2>
+       <p>Every dream deserves a place here.</p>
+       <button id="downloadCollage" class="primary-button">
+          DOWNLOAD MY COLLAGE <span>↗</span>
+       </button>
+     </div>
+
+     <div class="vision-board-grid" id="visionBoard">
+       <div class="empty-board" id="emptyBoard">
+         <span>✧</span>
+         <h3>A blank space, full of possibility.</h3>
+         <p>Add your first dream and watch your vision come to life.</p>
+       </div>
+    </div>
+   </div>
+
+      <div class="studio-footer"><span>OWN YOUR AMBITION.</span><span>MOVE WITH INTENTION.</span><span></span></div>
+    </section>
+    <section class="inspiration-section" id="inspiration">
+      <div class="inspiration-heading">
+        <p class="eyebrow">✧ A LITTLE REMINDER</p>
+        <h2>Words to keep<br><em>you going.</em></h2>
+        <p>Come back to these whenever you need a reminder of what you're capable of.</p>
+      </div>
+
+      <div class="affirmation-card">
+        <span class="affirmation-star">✧</span>
+        <p id="affirmationText">
+            I am allowed to want big things.
+        </p>
+        <button id="newAffirmation">Another reminder ↗</button>
+      </div>
+
+      <div class="prompt-area">
+         <p class="eyebrow">✧ NOT SURE WHAT TO PIN?</p>
+         <h3>Start with a little question.</h3>
+         <p id="promptText">What would you try if nobody was judging?</p>
+         <button id="newPrompt">Give me another prompt ✨</button>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
